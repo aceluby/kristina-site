@@ -1,0 +1,11 @@
+[Unit]
+Description=Kristina Luby website preview
+
+[Service]
+Type=simple
+WorkingDirectory=%h/git/kristina-luby-site
+ExecStart=/usr/bin/python3 -m http.server 8081 --bind 127.0.0.1
+Restart=on-failure
+
+[Install]
+WantedBy=default.target
